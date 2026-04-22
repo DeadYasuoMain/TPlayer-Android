@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Obsidian Cinema Theme Colors -->
+    <color name="background">#060e20</color>
+    <color name="surface">#060e20</color>
+    <color name="surface_container">#0d1729</color>
+    <color name="surface_container_high">#141f38</color>
+    <color name="surface_container_highest">#1c2a4a</color>
+    <color name="primary">#BD9DFF</color>
+    <color name="primary_dim">#8A4CFC</color>
+    <color name="primary_variant">#8A6BC6</color>
+    <color name="primary_container">#2A1A5E</color>
+    <color name="secondary">#C38BF5</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent_purple">#BD9DFF</color>
+    <color name="surface_dark">#060E20</color>
+    <color name="surface_variant">#1A1C1E</color>
+    <color name="transparent_dark">#80000000</color>
+    <color name="text_secondary">#9DA0A5</color>
+    <color name="on_surface">#dee5ff</color>
+    <color name="on_surface_variant">#a3aac4</color>
+    <color name="on_surface_dim">#6b7394</color>
+    <color name="error">#ffb4ab</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="violet_glow">#1A7C3AED</color>
+    <color name="ripple_color">#207C3AED</color>
+</resources>
